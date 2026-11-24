@@ -86,6 +86,11 @@ startChase() needs to change isChasing to true and then move the bat game object
 ### W8
 the original code changed the muskrat's position based on the global directional vector rather than the muskrat's local directional vector. this meant that, instead of the forward and backward buttons moving the muskrat forward and backward based on its current rotation, they simply move it forward and backward along the same global axis independent of the muskrat's own rotation. 
 
+### W8
+table 18
+https://docs.google.com/drawings/d/1guaLHKu4HPlHOXf-3tyLUzdFrcX5fQPuAd4iNXwO-ZM/edit?usp=sharing 
+worked on NPC section
+
 ## Open-Source Assets
 
 ### W1
